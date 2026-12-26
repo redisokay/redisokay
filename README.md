@@ -1,4 +1,4 @@
-# WIP!!
+# HI THERE! !!
 <img align="center" src="https://file.garden/agIYfQeM_iHVXhgb/ezgif.com-gif-maker_1.gif" alt="Banner"> <br/>
 ___
 <img width="30" src= "https://64.media.tumblr.com/ac01b79d5f15dfcb3c9ff5493d47ba8c/903c527f2cf349fb-69/s75x75_c1/e5add3676c63216404e0709de2f707c495cb7699.gifv" alt="xmas"> [STRAWPAGE](https://redisok.straw.page)
