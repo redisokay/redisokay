@@ -1,4 +1,5 @@
 # WIP!!
+[<img align="center" width="500" src="https://file.garden/agIYfQeM_iHVXhgb/ezgif.com-gif-maker_1.gif" alt="Banner">] <br/>
 [STRAWPAGE](https://redisok.straw.page)
 [ATABOOK](https://redisok.atabook.org/)
 [TUMBLR](https://www.tumblr.com/blog/redisokk)
